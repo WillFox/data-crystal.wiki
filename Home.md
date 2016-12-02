@@ -1,5 +1,5 @@
 
-### Data Crystal
+# Data Crystal
 Welcome to Data Crystal Data Management System.  A Django-based, distributed, fully customizable data framework built for compatibility with all Data Crystal Users while maintaining strict user access control. Ideal for meta-data analysis, machine learning tasks, simplified data review and access, and streamlined collaboration. 
 
 ## Why Data Crystal
